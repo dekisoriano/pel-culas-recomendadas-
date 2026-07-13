@@ -1,0 +1,77 @@
+/* RESET */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #98e097;
+    color: #96de97;
+    padding: 40px;
+}
+
+/* TÍTULO */
+
+h1{
+    text-align: center;
+    color: #de7bb6;
+    margin-bottom: 20px;
+}
+
+/* PÁRRAFO INTRODUCTORIO */
+
+body > p{
+    text-align: justify;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* LISTA */
+
+ul{
+    list-style: none;
+}
+
+/* TARJETAS DE PELÍCULAS */
+
+.movie,
+ul div{
+    background-color: rgb(109, 186, 112);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,.2);
+}
+
+/* NOMBRE DE LA PELÍCULA */
+
+li{
+    font-size: 22px;
+    font-weight: bold;
+    color: #faf2f2;
+    margin-bottom: 10px;
+}
+
+/* DESCRIPCIÓN */
+
+li + p{
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* EFECTO */
+
+.movie:hover,
+ul div:hover{
+    transform: scale(1.02);
+    transition: .3s;
+}
+
+p {
+    color: rgb(39, 38, 38);
+}
